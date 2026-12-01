@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>สร้างบัญชี HoN ของคุณ</title>
+</head>
+<body>
+    <html>
+<body style="background-color:#FBEBDA;">
+
+</body>
+</html>
+
+    <h1>สร้างบัญชี HoN ของคุณ</h1>
+    <p>กรอกข้อมูลให้ครบถ้วน ช่องที่มี * หมายถึงจำเป็นต้องกรอก</p>
+    <form>
+        <fieldset>
+            <legend>กรอกข้อมูลของคุณเพื่อเริ่มต้นใช้งาน</legend>
+            <p>
+                <label for="firstname">ชื่อ *</label><br>
+                <input type="text" id="firstname" name="firstname" required>
+            </p>
+            <p>
+                <label for="lastname">นามสกุล *</label><br>
+                <input type="text" id="lastname" name="lastname" required>
+            </p>
+            <p>
+                <label for="email">อีเมล *</label><br>
+                <input type="email" id="email" name="email"
+                    placeholder="name@gmail.com"
+                    required autocomplete="email">                    
+            </p>
+            <p>
+                <label for="username">Username(ใช้สำหรับเข้าสู่ระบบ) *</label><br>
+                <input type="text" id="username" name="username"
+                    placeholder="ตั้งชื่อผู้ใช้ของคุณ"
+                    required minlength="4" maxlength="20"
+                    pattern="[a-zA-Z0-9]+"
+                    title="ใช้ได้เฉพาะ a-z, 0-9 และ _ ความยาว 4-20 ตัว">
+            </p>
+            <p>
+                <label for="password">รหัสผ่าน *</label><br>
+                <input type="password" id="password" name="password"
+                    placeholder="รหัสผ่าน" required minlength="8"
+                    autocomplete="new-password">
+            </p>
+            <p>
+                <label for="confirm-password">ยืนยันรหัสผ่าน *</label><br>
+                <input type="password" id="confirm-password" name="confirm-password"
+                    placeholder="ยืนยันรหัสผ่าน" required minlength="8"
+                    autocomplete="new-password">
+            </p>
+            <div style="margin-bottom: 12px;">
+  <label for="referral" style="display: block; margin-bottom: 4px;">
+    รหัสแนะนำหรือรหัสแคมเปญ (ไม่บังคับ)
+  </label>
+  <input 
+    type="text" 
+    id="referral" 
+    name="referral" 
+    placeholder="กรอกรหัสแนะนำหรือรหัสแคมเปญ"
+    style="width: 260px; padding: 4px 6px; box-sizing: border-box;">
+</div>
+</fieldset>
+<p>
+    <button type="submit">สร้างบัญชี</button> 
+</p>
